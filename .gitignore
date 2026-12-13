@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+node_modules/
+npm-debug.log*
+*.log
+*.macaroon
+tls.cert
+*.key
+*.pem
+wallet/
+data/

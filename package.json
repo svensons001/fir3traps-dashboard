@@ -1,0 +1,7 @@
+{
+  "name": "fir3traps-dashboard",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Private Lightning node operations dashboard for Fir3trap",
+  "scripts": {"start": "node server.js"}
+}
